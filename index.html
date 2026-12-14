@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scribble: כותבים בטלפון, מופיע במחשב</title>
+<meta name="description" content="כותבים באצבע בטלפון והטקסט מופיע במחשב. חינם, בעברית ובאנגלית, ל-Mac ול-Windows.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf8;--ink:#111;--mute:#66665f;--line:#e6e6e0;--card:#fff;--blue:#1f6feb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Rubik,system-ui,sans-serif}
+main{max-width:880px;margin:0 auto;padding:0 22px 64px}
+header{text-align:center;padding:64px 0 8px}
+header img{width:88px;height:88px;border-radius:20px;box-shadow:0 8px 24px #0002}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.2;font-weight:600;margin:22px 0 10px;text-wrap:balance}
+.sub{color:var(--mute);margin:0;text-wrap:balance}
+.dls{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:34px 0 12px}
+.dl{display:flex;align-items:center;justify-content:center;min-height:62px;min-width:240px;padding:0 28px;border-radius:18px;background:var(--blue);color:#fff;text-decoration:none;font-weight:500;font-size:20px}
+.dl:hover{background:#1a5fd0}
+.small{font-size:14px;color:var(--mute);margin:0;text-align:center}
+h2{font-size:26px;font-weight:600;text-align:center;margin:72px 0 22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 26px}
+.tabs{display:flex;gap:6px;justify-content:center;margin-bottom:18px}
+.tabs button{font:500 17px Rubik,sans-serif;min-height:46px;padding:0 30px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+ol{list-style:none;margin:0;padding:0;counter-reset:n;display:grid;gap:22px}
+ol li{counter-increment:n;display:grid;grid-template-columns:36px 1fr;gap:14px}
+ol li::before{content:counter(n);width:36px;height:36px;border-radius:50%;background:#e8f0fd;color:var(--blue);font-weight:600;display:grid;place-items:center}
+li b{display:block;font-weight:500}
+li span{display:block;color:var(--mute);font-size:16px}
+.k{display:inline-block;direction:ltr;unicode-bidi:isolate;background:#f0f0ec;border-radius:7px;padding:0 7px;font-size:.93em;color:var(--ink)}
+li a,.small a{color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.c{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 12px 16px;text-align:center}
+.c svg{width:84px;height:112px;display:block;margin:0 auto 10px}
+.c b{display:block;font-weight:500;font-size:16px;line-height:1.35;text-wrap:balance}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:0 22px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:500;padding:16px 0}
+details p{margin:0 0 18px;color:var(--mute);font-size:16px}
+footer{margin-top:56px;text-align:center;color:var(--mute);font-size:14px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="">
+  <h1>כותבים בטלפון,<br>מופיע במחשב</h1>
+  <p class="sub">כתב יד באצבע, בעברית או באנגלית, לכל תיבת טקסט: צ'אט, מייל, מסמך.</p>
+  <div class="dls">
+    <a class="dl" href="Scribble-Mac.zip" download data-os="mac">הורדה ל־Mac</a>
+    <a class="dl" href="Scribble-Windows.zip" download data-os="win">הורדה ל־Windows</a>
+  </div>
+  <p class="small">חינם, בלי חשבון. צריך מחשב וטלפון על אותו Wi-Fi.</p>
+</header>
+
+<h2 id="setup">התקנה, פעם אחת</h2>
+<div class="tabs" role="tablist" aria-label="סוג המחשב">
+  <button type="button" role="tab" data-os="mac" aria-selected="true">Mac</button>
+  <button type="button" role="tab" data-os="win" aria-selected="false">Windows</button>
+</div>
+
+<div class="box" data-panel="mac" role="tabpanel">
+<ol>
+  <li><div><b>מתקינים Node.js</b><span>תוכנה חינמית ש־Scribble צריך. מ־<a href="https://nodejs.org" target="_blank" rel="noopener">nodejs.org</a>, גרסת LTS.</span></div></li>
+  <li><div><b>פותחים את הקובץ שהורדתם</b><span>לחיצה כפולה. נוצרת תיקייה בשם <span class="k">Scribble</span>.</span></div></li>
+  <li><div><b>לוחצים פעמיים על <span class="k">Scribble.command</span></b><span>המק יחסום בפעם הראשונה. לוחצים <span class="k">Done</span>, נכנסים ל־<span class="k">System Settings → Privacy &amp; Security</span>, לוחצים <span class="k">Open Anyway</span> ופותחים שוב.</span></div></li>
+  <li><div><b>מרשים למק להקליד</b><span><span class="k">System Settings → Privacy &amp; Security → Accessibility</span>, מדליקים את <span class="k">Terminal</span>.</span></div></li>
+  <li><div><b>סורקים את הקוד עם הטלפון</b><span>הוא נפתח לבד בדפדפן. אם קופצת שאלה, לוחצים <span class="k">Allow</span>.</span></div></li>
+  <li><div><b>לוחצים על תיבת טקסט במחשב, וכותבים בטלפון</b><span>את חלון ה־Terminal משאירים פתוח.</span></div></li>
+</ol>
+</div>
+
+<div class="box" data-panel="win" role="tabpanel" hidden>
+<ol>
+  <li><div><b>מחלצים את הקובץ שהורדתם</b><span>קליק ימני על הקובץ, ואז <span class="k">Extract All</span>.</span></div></li>
+  <li><div><b>לוחצים פעמיים על <span class="k">start.bat</span></b><span>אם Windows מזהיר: <span class="k">More info</span> ואז <span class="k">Run anyway</span>.</span></div></li>
+  <li><div><b>אם חסר Node.js, הוא יותקן</b><span>בסיום סוגרים את החלון ולוחצים שוב על <span class="k">start.bat</span>.</span></div></li>
+  <li><div><b>אם Windows שואל על חומת האש</b><span>לוחצים <span class="k">Allow</span>.</span></div></li>
+  <li><div><b>סורקים את הקוד עם הטלפון</b><span>הוא נפתח לבד בדפדפן.</span></div></li>
+  <li><div><b>לוחצים על תיבת טקסט במחשב, וכותבים בטלפון</b><span>את החלון השחור משאירים פתוח.</span></div></li>
+</ol>
+</div>
+<p class="small" style="margin-top:14px">טיפ לטלפון: בתפריט השיתוף בוחרים "הוסף למסך הבית", ואז Scribble נפתח במסך מלא.</p>
+
+<h2>איך כותבים</h2>
+<div class="grid"><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M40 84c4-22 8-22 11 0s8 22 11 0 8-22 11 0 6 14 9 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="78" cy="98" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>כותבים ועוצרים רגע</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M41 78c4-14 8-14 11 0s8 14 11 0 8-14 11 0" fill="none" stroke="#8a8a8a" stroke-width="4" stroke-linecap="round"/><path d="M38 56L82 72L38 88L82 104L38 120" fill="none" stroke="#ff5a4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>שרבוט זיגזג מוחק</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M42 62H78" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 52L42 62L52 72M68 52L78 62L68 72" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>שתי אצבעות הצידה מוחקות מילה</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M60 96V34" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 46L60 34L72 46" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="120" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="120" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>שתי אצבעות למעלה שולחות</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><circle cx="46" cy="40" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="40" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><path d="M60 64V126" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 114L60 126L72 114" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>שתי אצבעות למטה מנקות הכל</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><rect x="38" y="28" width="44" height="18" rx="5" fill="#f4f4f2"/><circle cx="60" cy="66" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><rect x="38" y="92" width="22" height="14" rx="7" fill="none" stroke="#58a6ff" stroke-width="3"/><rect x="64" y="92" width="18" height="14" rx="7" fill="none" stroke="#58a6ff" stroke-width="3"/></svg><b>נוגעים במילה וכותבים מחדש</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M42 62c4-22 8-22 11 0s8 22 11 0 8-22 11 0" fill="none" stroke="#8a8a8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="108" r="13" fill="none" stroke="#1f6feb" stroke-width="3"/><circle cx="74" cy="108" r="13" fill="none" stroke="#1f6feb" stroke-width="3"/><circle cx="46" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>נקישה בשתי אצבעות: למילה הבאה</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><rect x="39" y="22" width="42" height="36" rx="5" fill="#f4f4f2"/><path d="M46 33H70M46 46H58" stroke="#111" stroke-width="3" stroke-linecap="round"/><rect x="44" y="80" width="32" height="26" rx="13" fill="#1f6feb"/><path d="M68 86V95H54M59 90L54 95L59 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>כפתור ↵ יורד שורה</b></div></div>
+
+<h2>משהו לא עובד?</h2>
+<details><summary>המילה מופיעה בטלפון אבל לא במחשב</summary><p>לוחצים בתוך תיבת הטקסט במחשב. במק בודקים ש־Terminal מודלק ב־Accessibility, סוגרים את חלון ה־Terminal ומפעילים שוב.</p></details>
+<details><summary>הטלפון לא מצליח להתחבר</summary><p>הטלפון והמחשב צריכים להיות על אותה רשת Wi-Fi. ב־Windows מאשרים את Node בחומת האש. רשתות אורחים וציבוריות לפעמים חוסמות.</p></details>
+<details><summary>המסך של הטלפון נכבה</summary><p>בזמן הכתיבה מגדירים בטלפון נעילה אוטומטית ל"אף פעם", ואחר כך מחזירים.</p></details>
+<details><summary>איך מקבלים גרסה חדשה</summary><p>מורידים שוב מהדף הזה ופותחים במקום הישנה.</p></details>
+<details><summary>פרטיות</summary><p>כתב היד והמילים האחרונות נשלחים לשירות הזיהוי של Google. לא לכתוב סיסמאות, ולהשתמש ברשת ביתית. הדבקה מחליפה את מה שהועתק במחשב.</p></details>
+
+<footer>גרסה מ־14 בדצמבר 2026</footer>
+</main>
+<script>
+const show = (os) => {
+  document.querySelectorAll("[role=tab]").forEach((b) => b.setAttribute("aria-selected", b.dataset.os === os));
+  document.querySelectorAll("[data-panel]").forEach((p) => (p.hidden = p.dataset.panel !== os));
+};
+document.querySelectorAll("[role=tab]").forEach((b) => (b.onclick = () => show(b.dataset.os)));
+// a download also opens that computer's steps
+document.querySelectorAll(".dl").forEach((a) => a.addEventListener("click", () => { show(a.dataset.os); document.getElementById("setup").scrollIntoView(); }));
+if (/Windows/.test(navigator.userAgent)) show("win");
+</script>
+</body>
+</html>
