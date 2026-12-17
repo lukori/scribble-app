@@ -89,6 +89,15 @@ footer{margin-top:56px;text-align:center;color:var(--mute);font-size:14px}
 </div>
 <p class="small" style="margin-top:14px">טיפ לטלפון: בתפריט השיתוף בוחרים "הוסף למסך הבית", ואז Scribble נפתח במסך מלא.</p>
 
+<h2>יש לך Claude? תן לו לעשות הכל</h2>
+<div class="box">
+<p style="margin:0 0 14px">מעתיקים את ההודעה, מדביקים ב־Claude Code, והוא מוריד, בודק ומתקין. ההורדה בלי Claude נשארת למעלה.</p>
+<pre id="pr" dir="rtl" style="white-space:pre-wrap;margin:0 0 16px;background:#f0f0ec;border-radius:14px;padding:16px 18px;font:15px/1.6 Rubik,sans-serif">הורד את Scribble: https://lukori.github.io/scribble-app/ (בחר את הקובץ של מערכת ההפעלה שלי, Mac או Windows).
+פתח אותו בתיקייה חדשה, קרא את הקוד לפני שמריצים וספר לי אם משהו נראה חשוד.
+אחר כך התקן לפי קובץ ה־README שבפנים, הפעל, והסבר לי צעד אחר צעד איך לסרוק עם הטלפון ומה לאשר במחשב (Node.js, הרשאת Accessibility במק, חומת אש ב־Windows).</pre>
+<button class="dl" id="cp" style="border:0;cursor:pointer;font-family:inherit">העתק הודעה</button>
+</div>
+
 <h2>איך כותבים</h2>
 <div class="grid"><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M40 84c4-22 8-22 11 0s8 22 11 0 8-22 11 0 6 14 9 8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="78" cy="98" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>כותבים ועוצרים רגע</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M41 78c4-14 8-14 11 0s8 14 11 0 8-14 11 0" fill="none" stroke="#8a8a8a" stroke-width="4" stroke-linecap="round"/><path d="M38 56L82 72L38 88L82 104L38 120" fill="none" stroke="#ff5a4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>שרבוט זיגזג מוחק</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M42 62H78" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 52L42 62L52 72M68 52L78 62L68 72" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>שתי אצבעות הצידה מוחקות מילה</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M60 96V34" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 46L60 34L72 46" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="120" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="120" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>שתי אצבעות למעלה שולחות</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><circle cx="46" cy="40" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="40" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><path d="M60 64V126" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 114L60 126L72 114" fill="none" stroke="#1f6feb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>שתי אצבעות למטה מנקות הכל</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><rect x="38" y="28" width="44" height="18" rx="5" fill="#f4f4f2"/><circle cx="60" cy="66" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><rect x="38" y="92" width="22" height="14" rx="7" fill="none" stroke="#58a6ff" stroke-width="3"/><rect x="64" y="92" width="18" height="14" rx="7" fill="none" stroke="#58a6ff" stroke-width="3"/></svg><b>נוגעים במילה וכותבים מחדש</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><path d="M42 62c4-22 8-22 11 0s8 22 11 0 8-22 11 0" fill="none" stroke="#8a8a8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46" cy="108" r="13" fill="none" stroke="#1f6feb" stroke-width="3"/><circle cx="74" cy="108" r="13" fill="none" stroke="#1f6feb" stroke-width="3"/><circle cx="46" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/><circle cx="74" cy="108" r="8" fill="#1f6feb" stroke="#fff" stroke-width="2.5"/></svg><b>נקישה בשתי אצבעות: למילה הבאה</b></div><div class="c"><svg viewBox="0 0 120 160" aria-hidden="true"><rect x="28" y="6" width="64" height="148" rx="12" fill="#fff" stroke="#111" stroke-width="4"/><rect x="34" y="14" width="52" height="132" rx="7" fill="#000"/><rect x="39" y="22" width="42" height="36" rx="5" fill="#f4f4f2"/><path d="M46 33H70M46 46H58" stroke="#111" stroke-width="3" stroke-linecap="round"/><rect x="44" y="80" width="32" height="26" rx="13" fill="#1f6feb"/><path d="M68 86V95H54M59 90L54 95L59 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>כפתור ↵ יורד שורה</b></div></div>
 
@@ -99,7 +108,7 @@ footer{margin-top:56px;text-align:center;color:var(--mute);font-size:14px}
 <details><summary>איך מקבלים גרסה חדשה</summary><p>מורידים שוב מהדף הזה ופותחים במקום הישנה.</p></details>
 <details><summary>פרטיות</summary><p>כתב היד והמילים האחרונות נשלחים לשירות הזיהוי של Google. לא לכתוב סיסמאות, ולהשתמש ברשת ביתית. הדבקה מחליפה את מה שהועתק במחשב.</p></details>
 
-<footer>גרסה מ־14 בדצמבר 2026</footer>
+<footer>גרסה מ־17 בדצמבר 2026</footer>
 </main>
 <script>
 const show = (os) => {
@@ -110,6 +119,11 @@ document.querySelectorAll("[role=tab]").forEach((b) => (b.onclick = () => show(b
 // a download also opens that computer's steps
 document.querySelectorAll(".dl").forEach((a) => a.addEventListener("click", () => { show(a.dataset.os); document.getElementById("setup").scrollIntoView(); }));
 if (/Windows/.test(navigator.userAgent)) show("win");
+document.getElementById("cp").onclick = async (e) => {
+  await navigator.clipboard.writeText(document.getElementById("pr").textContent);
+  e.target.textContent = "הועתק ✓";
+  setTimeout(() => (e.target.textContent = "העתק הודעה"), 2000);
+};
 </script>
 </body>
 </html>
